@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Dylan Morrison-Story</title>
+<meta name="description" content="Portfolio of Dylan Morrison-Story, gameplay and systems programmer in Calgary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Dylan Morrison-Story</a>
+  <nav aria-label="Main">
+    <a href="list.html#projects" aria-current="page">Projects</a>
+    <a href="about.html">About</a>
+    <a href="mailto:dylan.story@outlook.com">Contact</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <h1 id="name">Dylan<br>Morrison-Story</h1>
+      <p class="role">Gameplay and systems programmer</p>
+      <p>I build gameplay systems in Unity and Unreal Engine 5, from enemy AI and upgrade systems to physics-driven mechanics. I'm finishing an Associate's Degree in Advanced Game Development at Bow Valley College in Calgary.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">See projects</a>
+        <a class="btn ghost" href="about.html">About and CV</a>
+      </div>
+    </div>
+    <div>
+      <canvas id="tether" class="tether" aria-label="Interactive animation of two nodes joined by a physics rope"></canvas>
+      <p class="tether-caption">Move your cursor over the box to pull the tether.</p>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <a class="project" href="projects/aliens-vs-humans.html">
+      <div class="cover avh"><span>Aliens VS Humans</span>
+        <!-- TODO: <img src="assets/images/aliens-vs-humans.jpg" alt="Aliens VS Humans gameplay screenshot"> -->
+      </div>
+      <div>
+        <h3>Aliens VS Humans</h3>
+        <p class="meta">Lead Systems Programmer, Unity 6, C#, Team of 2</p>
+        <p>My capstone game. As the team's sole programmer, I built the gameplay systems that make up the core loop, including tethered split-screen play.</p>
+        <span class="more">View project</span>
+      </div>
+    </a>
+    <a class="project" href="projects/westwitch.html">
+      <div class="cover ww"><span>WestWitch</span>
+        <!-- TODO: <img src="assets/images/westwitch.jpg" alt="WestWitch gameplay screenshot"> -->
+      </div>
+      <div>
+        <h3>WestWitch</h3>
+        <p class="meta">Enemy Programmer, Unity 6, C#, Team of 6</p>
+        <p>A 3D gun-fighting roguelike deckbuilder. I programmed the enemies, including elemental enemy variants and a multi-phase boss.</p>
+        <span class="more">View project</span>
+      </div>
+    </a>
+    <a class="project" href="projects/blackout.html">
+      <div class="cover bo"><span>Blackout</span>
+        <!-- TODO: <img src="assets/images/blackout.jpg" alt="Blackout gameplay screenshot"> -->
+      </div>
+      <div>
+        <h3>Blackout</h3>
+        <p class="meta">Programmer, Unity, C#, Team of 3</p>
+        <p>A ghost-hunting game made in 48 hours, where players track ghosts through onomatopoeia. I programmed the ghost behaviours and trap items.</p>
+        <span class="more">View project</span>
+      </div>
+    </a>
+  </section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <p>Dylan Morrison-Story, Calgary, Alberta</p>
+  <ul>
+    <li><a href="mailto:dylan.story@outlook.com">Email</a></li>
+    <li><a href="https://github.com/SparkyBoiz">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/dylan-morrison-story">LinkedIn</a></li>
+    <li><a href="https://ysgram0r.itch.io">itch.io</a></li>
+  </ul>
+</div></footer>
+<script src="assets/tether.js"></script>
+</body>
+</html>
