@@ -14,55 +14,66 @@
 <header class="site-header"><div class="wrap">
   <a class="brand" href="index.html">Dylan Morrison-Story</a>
   <nav aria-label="Main">
-    <a href="list.html#projects">Projects</a>
+    <a href="index.html#projects" aria-current="page">Projects</a>
     <a href="about.html">About</a>
     <a href="mailto:dylan.story@outlook.com">Contact</a>
   </nav>
 </div></header>
 <main>
 <div class="wrap">
-  <section class="hall-intro">
-    <h1>Dylan Morrison-Story</h1>
-    <p class="role">Gameplay and systems programmer</p>
-    <p class="how">Walk with the arrow keys or A and D, then press E at a door. Or click any door. <a href="list.html">Prefer a list? View all projects.</a></p>
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <h1 id="name">Dylan<br>Morrison-Story</h1>
+      <p class="role">Gameplay and systems programmer</p>
+      <p>I build gameplay systems in Unity and Unreal Engine 5, from enemy AI and upgrade systems to physics-driven mechanics. I'm finishing an Associate's Degree in Advanced Game Development at Bow Valley College in Calgary.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">See projects</a>
+        <a class="btn ghost" href="about.html">About and CV</a>
+      </div>
+    </div>
+    <div>
+      <canvas id="tether" class="tether" aria-label="Interactive animation of two nodes joined by a physics rope"></canvas>
+      <p class="tether-caption">Move your cursor or finger over the box to pull the tether.</p>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <a class="project" href="projects/aliens-vs-humans.html">
+      <div class="cover avh"><span>Aliens VS Humans</span>
+        <!-- TODO: <img src="assets/images/aliens-vs-humans.jpg" alt="Aliens VS Humans gameplay screenshot"> -->
+      </div>
+      <div>
+        <h3>Aliens VS Humans</h3>
+        <p class="meta">Lead Systems Programmer, Unity 6, C#, Team of 2</p>
+        <p>My capstone game. As the team's sole programmer, I built the gameplay systems that make up the core loop, including tethered split-screen play.</p>
+        <span class="more">View project</span>
+      </div>
+    </a>
+    <a class="project" href="projects/westwitch.html">
+      <div class="cover ww"><span>WestWitch</span>
+        <!-- TODO: <img src="assets/images/westwitch.jpg" alt="WestWitch gameplay screenshot"> -->
+      </div>
+      <div>
+        <h3>WestWitch</h3>
+        <p class="meta">Enemy Programmer, Unity 6, C#, Team of 6</p>
+        <p>A 3D gun-fighting roguelike deckbuilder. I programmed the enemies, including elemental enemy variants and a multi-phase boss.</p>
+        <span class="more">View project</span>
+      </div>
+    </a>
+    <a class="project" href="projects/blackout.html">
+      <div class="cover bo"><span>Blackout</span>
+        <!-- TODO: <img src="assets/images/blackout.jpg" alt="Blackout gameplay screenshot"> -->
+      </div>
+      <div>
+        <h3>Blackout</h3>
+        <p class="meta">Programmer, Unity, C#, Team of 3</p>
+        <p>A ghost-hunting game made in 48 hours, where players track ghosts through onomatopoeia. I programmed the ghost behaviours and trap items.</p>
+        <span class="more">View project</span>
+      </div>
+    </a>
   </section>
 </div>
-<section class="hall" aria-label="Hallway of projects" tabindex="-1">
-  <div class="world" style="width:2160px">
-    <div class="char" aria-hidden="true"><span class="visor"></span></div>
-      <a class="door avh" id="aliens-vs-humans" href="projects/aliens-vs-humans.html" style="left:300px">
-        <span class="sign">Aliens VS Humans</span>
-        <span class="frame"><span class="panel"><span class="knob"></span></span></span>
-        <span class="sub">Lead Systems Programmer</span>
-        <span class="hint">Press E to enter</span>
-      </a>
-      <a class="door ww" id="westwitch" href="projects/westwitch.html" style="left:640px">
-        <span class="sign">WestWitch</span>
-        <span class="frame"><span class="panel"><span class="knob"></span></span></span>
-        <span class="sub">Enemy Programmer</span>
-        <span class="hint">Press E to enter</span>
-      </a>
-      <a class="door bo" id="blackout" href="projects/blackout.html" style="left:980px">
-        <span class="sign">Blackout</span>
-        <span class="frame"><span class="panel"><span class="knob"></span></span></span>
-        <span class="sub">Programmer</span>
-        <span class="hint">Press E to enter</span>
-      </a>
-      <a class="door door-about" id="about" href="about.html" style="left:1320px">
-        <span class="sign">About me</span>
-        <span class="frame"><span class="panel"><span class="knob"></span></span></span>
-        <span class="sub">Skills, education, CV</span>
-        <span class="hint">Press E to enter</span>
-      </a>
-      <a class="door door-contact" id="contact" href="mailto:dylan.story@outlook.com" style="left:1660px">
-        <span class="sign">Contact</span>
-        <span class="frame"><span class="panel"><span class="knob"></span></span></span>
-        <span class="sub">Email me</span>
-        <span class="hint">Press E to enter</span>
-      </a>
-    <div class="floor" aria-hidden="true"></div>
-  </div>
-</section>
 </main>
 <footer class="site-footer"><div class="wrap">
   <p>Dylan Morrison-Story, Calgary, Alberta</p>
@@ -73,6 +84,6 @@
     <li><a href="https://ysgram0r.itch.io">itch.io</a></li>
   </ul>
 </div></footer>
-<script src="assets/hallway.js"></script>
+<script src="assets/tether.js"></script>
 </body>
 </html>

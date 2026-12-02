@@ -12,8 +12,3 @@ Search the files for `TODO`.
 - Videos: on each project page, replace the cover block with the YouTube iframe in the comment.
 - Build links: uncomment the buttons and paste your links.
 - CV: save your PDF as `assets/Dylan_Morrison-Story_CV.pdf`.
-
-## Pages
-- `index.html`: hallway home. Walk with arrow keys or A/D, press E at a door, or click a door. On phones the doors show as a tappable grid.
-- `list.html`: the original list-style home page, linked from the hallway and the Projects nav item.
-- `index.html#blackout` (or any project's file name) opens the hallway at that door. Project pages use this for their back link.
